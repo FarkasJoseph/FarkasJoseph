@@ -13,8 +13,6 @@ Computer Science BS/MS at Georgia Tech · Vice Lead, GNC at Propulsive Landers
 <a href="mailto:josephfarkas@gatech.edu"><img src="https://img.shields.io/badge/josephfarkas%40gatech.edu-003057?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCcgZmlsbD0nbm9uZScgc3Ryb2tlPSd3aGl0ZScgc3Ryb2tlLXdpZHRoPScyJyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnPjxyZWN0IHg9JzInIHk9JzQnIHdpZHRoPScyMCcgaGVpZ2h0PScxNicgcng9JzInLz48cGF0aCBkPSdtMjIgNy0xMCA2TDIgNycvPjwvc3ZnPg%3D%3D" alt="Email: josephfarkas@gatech.edu"></a>
 <a href="https://github.com/FarkasJoseph/Resume/blob/main/Joseph%20Farkas%20Resume.pdf"><img src="https://img.shields.io/badge/Resume-B3A369?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCcgZmlsbD0nbm9uZScgc3Ryb2tlPSd3aGl0ZScgc3Ryb2tlLXdpZHRoPScyJyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnPjxwYXRoIGQ9J00xNCAySDZhMiAyIDAgMCAwLTIgMnYxNmEyIDIgMCAwIDAgMiAyaDEyYTIgMiAwIDAgMCAyLTJWOHonLz48cGF0aCBkPSdNMTQgMnY2aDYnLz48cGF0aCBkPSdNMTYgMTNIOCcvPjxwYXRoIGQ9J00xNiAxN0g4Jy8%2BPC9zdmc%2B" alt="Resume (PDF)"></a>
 
-Robotics software intern at **NASA JPL**
-
 </div>
 
 ## About
@@ -24,13 +22,13 @@ Hiya, my name is Joseph. I'm a CS student at Georgia Tech who loves robots, rock
 ## Experience
 
 <p align="center">
-<a href="https://josephfarkas.com/#work"><img src="assets/logos/jpl.png" width="64" alt="NASA JPL" title="NASA Jet Propulsion Laboratory&#10;Software Engineering Intern, Robotics&#10;Aug 2026 – present&#10;Perseverance drive and arm planning, YAMCS support for Hermes"></a>&nbsp;
-<a href="https://josephfarkas.com/#work"><img src="assets/logos/ramp.png" width="64" alt="Ramp" title="Ramp&#10;Backend Software Engineering Intern&#10;May – Aug 2026&#10;LLM pipeline that cut misclassifications from 30% to 5%"></a>&nbsp;
-<a href="https://josephfarkas.com/#work"><img src="assets/logos/espl.png" width="64" alt="Engineering Space Policy Lab" title="Engineering Space Policy Lab, Georgia Tech&#10;Research Assistant&#10;Jan 2026 – present&#10;Modeling the downrange risk of space launches"></a>&nbsp;
-<a href="https://josephfarkas.com/#work"><img src="assets/logos/viasat.png" width="64" alt="Viasat" title="Viasat&#10;Software Engineering Intern&#10;Aug 2024 – May 2025&#10;Made ephemeris loading 90% more responsive"></a>&nbsp;
-<a href="https://josephfarkas.com/#work"><img src="assets/logos/propulsive-landers.png" width="64" alt="Propulsive Landers" title="Propulsive Landers @ Georgia Tech&#10;Vice Lead, Guidance, Navigation, and Controls&#10;Aug 2025 – present&#10;Kalman filters and nonlinear MPC in Rust"></a>&nbsp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FarkasJoseph/FarkasJoseph/main/assets/logos/frc1771-dark.png"><img src="assets/logos/frc1771.png" width="64" alt="FRC 1771" title="North Gwinnett Robotics (FRC 1771)&#10;Software Mentor&#10;Oct 2021 – present&#10;Curie Division winner, FRC Worlds 2025"></picture>&nbsp;
-<a href="https://josephfarkas.com/#work"><img src="assets/logos/robojackets.png" width="64" alt="RoboJackets" title="RoboJackets RoboCup&#10;Autonomous Software Team&#10;Aug 2025 – May 2026&#10;Multi-agent path planning for 6v6 robot soccer"></a>
+<img src="assets/logos/jpl.png" width="94" alt="NASA JPL" title="NASA Jet Propulsion Laboratory&#10;Software Engineering Intern, Robotics&#10;Aug 2026 – present&#10;Perseverance drive and arm planning, YAMCS support for Hermes">
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FarkasJoseph/FarkasJoseph/main/assets/logos/ramp-dark.png"><img src="assets/logos/ramp.png" width="60" alt="Ramp" title="Ramp&#10;Backend Software Engineering Intern&#10;May – Aug 2026&#10;LLM pipeline that cut misclassifications from 30% to 5%"></picture>
+<img src="assets/logos/espl.png" width="59" alt="Engineering Space Policy Lab" title="Engineering Space Policy Lab, Georgia Tech&#10;Research Assistant&#10;Jan 2026 – present&#10;Modeling the downrange risk of space launches">
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FarkasJoseph/FarkasJoseph/main/assets/logos/viasat-dark.png"><img src="assets/logos/viasat.png" width="99" alt="Viasat" title="Viasat&#10;Software Engineering Intern&#10;Aug 2024 – May 2025&#10;Made ephemeris loading 90% more responsive"></picture>
+<img src="assets/logos/propulsive-landers.png" width="67" alt="Propulsive Landers" title="Propulsive Landers @ Georgia Tech&#10;Vice Lead, Guidance, Navigation, and Controls&#10;Aug 2025 – present&#10;Kalman filters and nonlinear MPC in Rust">
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FarkasJoseph/FarkasJoseph/main/assets/logos/frc1771-dark.png"><img src="assets/logos/frc1771.png" width="56" alt="FRC 1771" title="North Gwinnett Robotics (FRC 1771)&#10;Software Mentor&#10;Oct 2021 – present&#10;Curie Division winner, FRC Worlds 2025"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FarkasJoseph/FarkasJoseph/main/assets/logos/robojackets-dark.png"><img src="assets/logos/robojackets.png" width="48" alt="RoboJackets" title="RoboJackets RoboCup&#10;Autonomous Software Team&#10;Aug 2025 – May 2026&#10;Multi-agent path planning for 6v6 robot soccer"></picture>
 </p>
 
 ## Projects
