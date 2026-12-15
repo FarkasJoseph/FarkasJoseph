@@ -22,7 +22,8 @@ Hiya, my name is Joseph. I'm a CS student at Georgia Tech who loves robots, rock
 ## Experience
 
 <p align="center">
-<img src="assets/logos/jpl.png" width="94" alt="NASA JPL" title="NASA Jet Propulsion Laboratory&#10;Software Engineering Intern, Robotics&#10;Aug 2026 – present&#10;Perseverance drive and arm planning, YAMCS support for Hermes">
+<img src="assets/logos/nasa.png" width="72" alt="NASA" title="NASA Jet Propulsion Laboratory&#10;Software Engineering Intern, Robotics&#10;Aug 2026 – present&#10;Perseverance drive and arm planning, YAMCS support for Hermes">
+<img src="assets/logos/jpl.png" width="81" alt="JPL" title="NASA Jet Propulsion Laboratory&#10;Software Engineering Intern, Robotics&#10;Aug 2026 – present&#10;Perseverance drive and arm planning, YAMCS support for Hermes">
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FarkasJoseph/FarkasJoseph/main/assets/logos/ramp-dark.png"><img src="assets/logos/ramp.png" width="60" alt="Ramp" title="Ramp&#10;Backend Software Engineering Intern&#10;May – Aug 2026&#10;LLM pipeline that cut misclassifications from 30% to 5%"></picture>
 <img src="assets/logos/espl.png" width="59" alt="Engineering Space Policy Lab" title="Engineering Space Policy Lab, Georgia Tech&#10;Research Assistant&#10;Jan 2026 – present&#10;Modeling the downrange risk of space launches">
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FarkasJoseph/FarkasJoseph/main/assets/logos/viasat-dark.png"><img src="assets/logos/viasat.png" width="99" alt="Viasat" title="Viasat&#10;Software Engineering Intern&#10;Aug 2024 – May 2025&#10;Made ephemeris loading 90% more responsive"></picture>
